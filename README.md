@@ -124,6 +124,21 @@ A aplicação permite fazer perguntas em linguagem natural sobre os dados e rece
 
 <div align="center">
 
+### 🧭 RADAR Digital | Gestão Antecipada de Produto
+**Automação • Governança Industrial • Gestão de Mudanças**
+
+[![Ver case](https://img.shields.io/badge/VER%20CASE-8B5CF6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jessicaprataborgesadm/jessicaprataborgesadm/tree/main/radar-digital-epm)
+
+</div>
+
+Case desenvolvido no contexto da atuação profissional no Grupo Boticário. Apresenta uma aplicação web para registrar problemas e oportunidades de melhoria em produtos, centralizar evidências visuais, acompanhar responsáveis e controlar prazos de análise. A versão pública utiliza dados demonstrativos sintéticos e documentação anonimizada.
+
+**Stack:** Google Apps Script · JavaScript · HTML5 · CSS3 · Bootstrap · Google Sheets · Google Drive · People API · MailApp
+
+---
+
+<div align="center">
+
 ### 📈 Dados & Analytics | Performance em Venda Direta
 **Business Intelligence • Qualidade de Dados • Indicadores**
 
