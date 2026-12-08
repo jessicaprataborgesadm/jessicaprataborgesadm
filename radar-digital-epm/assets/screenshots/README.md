@@ -1,0 +1,1 @@
+Esta pasta está reservada para capturas produzidas em ambiente pessoal de demonstração, com dados sintéticos e interface sem identidade visual corporativa. Não adicione capturas de produção nem dados pessoais ou internos.
