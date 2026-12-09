@@ -6,6 +6,8 @@ O **RADAR Digital** é uma aplicação web concebida para estruturar o registro,
 
 ---
 
+![Capa do RADAR Digital](assets/screenshots/radar-digital-capa.svg)
+
 ## Visão executiva
 
 O projeto surgiu da necessidade de tornar mais organizado e rastreável o fluxo de Gestão Antecipada de Produto (*Early Product Management — EPM*). A proposta foi oferecer à operação uma forma simples de registrar ocorrências e ideias de melhoria observadas no dia a dia, enquanto as áreas técnicas e de governança recebem informações estruturadas para avaliar, priorizar e acompanhar cada solicitação.
