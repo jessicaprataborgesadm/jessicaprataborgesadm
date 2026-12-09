@@ -14,6 +14,22 @@ O projeto surgiu da necessidade de tornar mais organizado e rastreável o fluxo 
 
 A aplicação foi concebida como um Web App serverless sobre Google Workspace, com interface própria, lógica de negócio modular em Google Apps Script, persistência em Google Sheets, repositório de evidências no Google Drive e notificações por e-mail com ficha executiva em PDF.
 
+## Galeria de telas
+
+As capturas abaixo mostram o fluxo demonstrativo, com dados e identidades anonimizados.
+
+| 1. Novo registro | 2. Continuação do formulário |
+|---|---|
+| ![Novo registro](assets/screenshots/01_novo_registro.jpg) | ![Continuação do formulário](assets/screenshots/02_formulario_continuacao.jpg) |
+
+| 3. Meus relatos | 4. Avaliação de governança |
+|---|---|
+| ![Meus relatos](assets/screenshots/03_meus_relatos.jpg) | ![Avaliação de governança com menu](assets/screenshots/04_avaliacao_governanca_menu.jpg) |
+
+| 5. Avaliação de governança | 6. Painel de governança |
+|---|---|
+| ![Avaliação de governança](assets/screenshots/05_avaliacao_governanca.jpg) | ![Painel de governança](assets/screenshots/06_painel_governanca.jpg) |
+
 ## O problema que o projeto aborda
 
 A documentação de concepção identificou duas limitações no cenário de referência:
