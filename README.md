@@ -131,6 +131,8 @@ A aplicação permite fazer perguntas em linguagem natural sobre os dados e rece
 
 </div>
 
+![Capa do RADAR Digital](./radar-digital-epm/assets/screenshots/radar-digital-capa.svg)
+
 Case desenvolvido no contexto da atuação profissional no Grupo Boticário. Apresenta uma aplicação web para registrar problemas e oportunidades de melhoria em produtos, centralizar evidências visuais, acompanhar responsáveis e controlar prazos de análise. A versão pública utiliza dados demonstrativos sintéticos e documentação anonimizada.
 
 **Stack:** Google Apps Script · JavaScript · HTML5 · CSS3 · Bootstrap · Google Sheets · Google Drive · People API · MailApp
