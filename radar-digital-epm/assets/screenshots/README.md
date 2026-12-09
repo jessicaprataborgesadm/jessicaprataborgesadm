@@ -1,1 +1,5 @@
-Esta pasta está reservada para capturas produzidas em ambiente pessoal de demonstração, com dados sintéticos e interface sem identidade visual corporativa. Não adicione capturas de produção nem dados pessoais ou internos.
+# Imagens do RADAR Digital
+
+- `radar-digital-capa.svg`: capa vetorial representativa do projeto, publicada no portfólio para destacar o case.
+
+As capturas anonimizadas da aplicação ainda não foram publicadas nesta pasta. Quando forem adicionadas, devem vir do ambiente demonstrativo com dados sintéticos. Não adicione capturas de produção, dados pessoais, identificadores ou informações internas.
