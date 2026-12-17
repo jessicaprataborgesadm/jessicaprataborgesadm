@@ -88,6 +88,23 @@ Apoio administrativo às operações para empresas de grande porte, com atuaçã
 
 ---
 
+## ✦ Projeto mobile em destaque
+
+<div align="center">
+
+### 🛒 MercadoFlow | Lista de compras compartilhada
+**React Native • TypeScript • Firebase • OCR • Offline-first**
+
+[![Documentação do projeto](https://img.shields.io/badge/VER%20PROJETO-8B5CF6?style=for-the-badge&logo=github&logoColor=white)](./mercadoflow/README.md)
+
+</div>
+
+Aplicativo mobile idealizado para organizar compras compartilhadas, acompanhar o orçamento durante a compra e consultar o histórico de gastos. Reúne lista sincronizada em tempo real, dashboard analítico, importação XLSX, leitura de preço por OCR no aparelho e suporte a operações offline.
+
+**Stack:** Expo · React Native · TypeScript · Firebase Authentication · Cloud Firestore · ML Kit · EAS Build
+
+---
+
 ## ✧ Projetos em destaque
 
 <div align="center">
